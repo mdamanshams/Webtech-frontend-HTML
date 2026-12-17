@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beating Heart</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #1a1a2e;
+      font-family: system-ui, sans-serif;
+    }
+
+    /* ---------- Heart shape (pure CSS) ---------- */
+    .heart {
+      position: relative;
+      width: 100px;
+      height: 90px;
+      animation: beat 1s infinite;
+      filter: drop-shadow(0 0 20px rgba(255, 77, 109, 0.7));
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      width: 52px;
+      height: 80px;
+      background: linear-gradient(135deg, #ff4d6d, #c9184a);
+      border-radius: 50px 50px 0 0;
+    }
+
+    .heart::before {
+      left: 50px;
+      transform: rotate(-45deg);
+      transform-origin: 0 100%;
+    }
+
+    .heart::after {
+      left: 0;
+      transform: rotate(45deg);
+      transform-origin: 100% 100%;
+    }
+
+    /* ---------- Heartbeat animation ---------- */
+    @keyframes beat {
+      0%, 100% {
+        transform: scale(1);
+      }
+      14% {
+        transform: scale(1.25);
+      }
+      28% {
+        transform: scale(1);
+      }
+      42% {
+        transform: scale(1.25);
+      }
+      70% {
+        transform: scale(1);
+      }
+    }
+
+    /* ---------- Optional label ---------- */
+    .label {
+      margin-top: 40px;
+      color: #ff8fab;
+      font-size: 1.1rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      animation: fade 1s infinite alternate;
+    }
+
+    @keyframes fade {
+      from { opacity: 0.4; }
+      to   { opacity: 1;   }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="heart"></div>
+  <p class="label">I Love You</p>
+
+</body>
+</html>

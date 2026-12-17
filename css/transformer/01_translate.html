@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 100px;
+            background: conic-gradient(blue , pink);
+            align-items: center;
+            line-height: 100px;
+            margin: 20px;
+            transition: 2s;
+        }
+        .box1:hover{
+            transform: translate(200px,200px);
+            background: linear-gradient(rgb(139, 82, 92),rgb(51, 51, 109));
+        }
+        .box2:hover{
+            transform: translatex(200px);
+            background: linear-gradient(rgb(139, 82, 92),rgb(51, 51, 109));
+        }
+        .box3:hover{
+            transform: translatey(200px);
+            background: linear-gradient(rgb(139, 82, 92),rgb(51, 51, 109));
+        }
+        .box4:hover{
+            transform: translate3d(200px,400px,200px);
+            background: linear-gradient(rgb(139, 82, 92),rgb(51, 51, 109));
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1">translate</div> <br><br>
+    <div class="box box2">translate</div> <br><br>
+    <div class="box box3">translate</div> <br><br>
+    <div class="box box4">translate</div>
+</body>
+</html>

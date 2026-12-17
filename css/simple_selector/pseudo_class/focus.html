@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* focus is a pseudo-class that is used to select elements when they are in focus. It is commonly used to change the style of input fields, textareas, and other form elements when the user clicks on them or navigates to them using the keyboard. */
+        input:focus{
+            background-color: rgb(107, 163, 232);
+            color: rgb(95, 22, 22);
+        }
+         button:disabled{
+            cursor: pointer;
+        }
+        input:checked+label{
+            cursor: pointer;
+            color:brown;
+        }
+    </style>
+</head>
+<body>
+    name: <input type="text" placeholder="Enter your name">
+    <button disabled>click me</button>
+    <br> <br>
+    <input type="checkbox">
+    <label>HTML</label>
+</body>
+</html>

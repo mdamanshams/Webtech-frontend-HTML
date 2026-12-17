@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+               background: #59C173;  /* fallback for old browsers */
+                background: -webkit-linear-gradient(to right, #5D26C1, #a17fe0, #59C173);  /* Chrome 10-25, Safari 5.1-6 */
+                background: linear-gradient(to right, #5D26C1, #a17fe0, #59C173); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+        
+        }
+        .navbar{
+            background-color: whit;
+            color: white;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            gap: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5)
+        }
+        .logo{
+            font-size: 28px;
+            color: white;
+            font-weight: bold;
+           font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .search input{
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            gap: 10px;
+            
+        }
+        .search input:focus{
+            background-color:burlywood
+        }
+        .search button{
+            width: 55px;
+            font-size: 20px;
+            border: none;
+            background-color: white;
+            border-radius: 10px;
+            margin-left: 5px;
+        }
+    
+        .nav-item{
+            font-size: 14px;
+            white-space: nowrap;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: black;
+            font-weight: bold;
+        }
+        .nav-item:hover{
+           color: white;
+           cursor: pointer;
+        }
+        .search{
+            flex: 1;
+            display: flex;
+            height: 40px;
+        }
+        .location{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            👽BOOKING
+        </div>
+        <div class="location">
+            Deliver to your<br>
+            <strong>Home</strong>
+        </div>
+        <div class="search">
+            <input type="text"  placeholder="seacrh">
+            <button>🔍</button>
+        </div>
+        <div class="nav-item">
+            Sign in
+        </div>
+        <div class="nav-item">
+            Log in
+        </div>
+    </nav>
+</body>
+</html>

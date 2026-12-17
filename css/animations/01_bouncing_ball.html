@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: deeppink;
+            border-radius: 50%;
+
+            animation-name: bounce;
+            /* aniamation-name: fade; */
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            animation-timing-function: ease-in;
+        }
+
+        @keyframes bounce {
+            0% {
+                transform: translateY(0);
+                /* transform: scaleX(0); */
+                background-color: rgb(245, 6, 22);
+
+            }
+            
+            100% {
+                transform: translateY(300px);
+                /* transform: scaleX(300px); */
+                background-color: rgb(6, 245, 22);
+            }
+        }
+        @keyframes bounce{
+            0%{
+                opacity: 0;
+            }
+            100%{
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

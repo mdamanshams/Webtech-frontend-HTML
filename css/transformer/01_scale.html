@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: lime;
+            align-items: center;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            background: conic-gradient(blue , pink);
+            align-items: center;
+            line-height: 100px;
+            margin: 20px;
+            transition: 2s;
+            border: 2px solid black;
+        }
+        .box1:hover{
+            /* transform: rotate(45deg); */
+            /* transform: translate(200px,200px); */
+            transform: scale(3);
+            background: linear-gradient(rgb(139, 82, 92),rgb(51, 51, 109));
+        }
+        .box2:hover{
+            /* transform: rotateX(180deg); */
+            /* transform: translatex(200px); */
+            transform: scaleX(1.5);
+            background: linear-gradient(rgb(139, 82, 92),rgb(51, 51, 109));
+        }
+        .box3:hover{
+            /* transform: rotateY(180deg); */            
+            /* transform: translatey(200px); */
+            transform: scaleY(1.5);
+            background: linear-gradient(rgb(139, 82, 92),rgb(51, 51, 109));
+        }
+        .box4:hover{
+           /* transform: rotate3d(1, 0, 0, 180deg); */
+            /* transform: translate3d(200px,400px,200px); */
+            transform: scale3d(2,3,4);
+            background: linear-gradient(rgb(139, 82, 92),rgb(51, 51, 109));
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1">translate</div> <br><br>
+    <div class="box box2">translate</div> <br><br>
+    <div class="box box3">translate</div> <br><br>
+    <div class="box box4">translate</div>
+</body>
+</html>

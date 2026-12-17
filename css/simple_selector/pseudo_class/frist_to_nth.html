@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* here we are putting list at centre */
+        ul {
+                list-style-position: inside;
+                text-align: center;
+        }
+        /* HERE ADDING COLOR AND PUTTING THE TEXT AT CENTRE */
+        h1{
+            color: bisque;
+            text-align: center;
+        }
+        /* first-child is a pseudo-class that is used to select the first child element of a parent element. It is commonly used to apply styles to the first item in a list or the first paragraph in a section. */
+        li:first-child{
+            color: rgb(12, 70, 141);
+            font-size: 30px;
+            text-align: center;
+            
+        }
+        /* last-child is a pseudo-class that is used to select the last child element of a parent element. It is commonly used to apply styles to the last item in a list or the last paragraph in a section. */
+        li:last-child{
+            color: rgb(141, 12, 70);
+            font-size: 30px;
+            text-align: center;
+        }
+        /* nth-child is a pseudo-class that is used to select elements based on their position in a parent element. It can be used to select every nth element, or to select specific elements based on their position. */
+        li:nth-child(2){
+            color: rgb(12, 141, 70);
+            font-size: 30px;
+            text-align: center;
+        }
+        li:nth-child(3){
+            color: rgb(141, 70, 12);
+            font-size: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>first-child last-child nth-child</h1>
+    <ul>
+        <li>first child</li>
+        <li>second child</li>
+        <li>third child</li>
+        <li>last child</li>
+    </ul>
+</body>
+</html>

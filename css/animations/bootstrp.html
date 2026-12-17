@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOTSTRAP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar md:navbar-expand bg-1">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+              Menu
+            </button>
+            <div class="menu">
+              <a class="menu-item" href="#">Action</a>
+              <a class="menu-item" href="#">Another action</a>
+              <hr class="menu-divider">
+              <a class="menu-item" href="#">Something else here</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+        <form class="hstack gap-2" role="search">
+          <input class="form-control" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn-solid btn-icon theme-secondary" type="submit">
+            <svg class="bi" width="16" height="16"><use href="#search" /></svg>
+          </button>
+        </form>
+      </div>
+    </dialog>
+  </div>
+</nav>
+<div class="spinner-border" role="status">
+  <span class="visually-hidden">Loading…</span>
+</div>
+
+<span class="badge theme-primary">
+  <span class="spinner-border" aria-hidden="true"></span>
+  <span role="status">Loading</span>
+</span>
+
+<button class="btn-subtle theme-primary" type="button" disabled>
+  <span class="spinner-border" aria-hidden="true"></span>
+  <span role="status">Loading…</span>
+</button>
+<button type="button" class="btn-solid theme-primary">Primary</button>
+<button type="button" class="btn-outline theme-primary">Primary</button>
+<button type="button" class="btn-subtle theme-primary">Primary</button>
+<button type="button" class="btn-text theme-primary">Primary</button>
+<button type="button" class="btn-solid theme-accent">Accent</button>
+<button type="button" class="btn-outline theme-accent">Accent</button>
+<button type="button" class="btn-subtle theme-accent">Accent</button>
+<button type="button" class="btn-text theme-accent">Accent</button>
+<button type="button" class="btn-solid theme-success">Success</button>
+<button type="button" class="btn-outline theme-success">Success</button>
+<button type="button" class="btn-subtle theme-success">Success</button>
+<button type="button" class="btn-text theme-success">Success</button>
+<button type="button" class="btn-solid theme-danger">Danger</button>
+<button type="button" class="btn-outline theme-danger">Danger</button>
+<button type="button" class="btn-subtle theme-danger">Danger</button>
+<button type="button" class="btn-text theme-danger">Danger</button>
+<button type="button" class="btn-solid theme-warning">Warning</button>
+<button type="button" class="btn-outline theme-warning">Warning</button>
+<button type="button" class="btn-subtle theme-warning">Warning</button>
+<button type="button" class="btn-text theme-warning">Warning</button>
+<button type="button" class="btn-solid theme-info">Info</button>
+<button type="button" class="btn-outline theme-info">Info</button>
+<button type="button" class="btn-subtle theme-info">Info</button>
+<button type="button" class="btn-text theme-info">Info</button>
+<button type="button" class="btn-solid theme-inverse">Inverse</button>
+<button type="button" class="btn-outline theme-inverse">Inverse</button>
+<button type="button" class="btn-subtle theme-inverse">Inverse</button>
+<button type="button" class="btn-text theme-inverse">Inverse</button>
+<button type="button" class="btn-solid theme-secondary">Secondary</button>
+<button type="button" class="btn-outline theme-secondary">Secondary</button>
+<button type="button" class="btn-subtle theme-secondary">Secondary</button>
+<button type="button" class="btn-text theme-secondary">Secondary</button>
+</body>
+</html>

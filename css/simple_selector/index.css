@@ -1,0 +1,30 @@
+/ID(id="") selector/
+#heading{
+    background-color: brown;
+}
+#heading:hover{
+   background-color: blueviolet;
+   font-size: 30px;
+}
+
+/class(class="") selector/
+.class{
+    color: aqua;
+}
+
+/Tag(tagname) selector/
+h4{
+    color:hotpink;
+
+}
+
+/Grouping(,) selector/
+u,p{
+    background-color: yellow;
+}
+
+
+/Universal selector/
+*{
+    background-color: darkseagreen;
+}
