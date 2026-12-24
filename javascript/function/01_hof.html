@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     function makeMultiplier(factor) {
+  return function multiply(x) {
+    return x * factor;
+  };
+}
+const double = makeMultiplier(2);
+console.log(double(7));                // 14
+
+// (b) Takes a function as argument
+function applyTwice(fn, value) {
+  return fn(fn(value));                // function composition
+}
+console.log(applyTwice(double, 3));    // 12
+
+// (c) Both: takes and returns a function
+const compose = (f, g) => x => f(g(x));
+console.log(compose(shout, greet)("bob")); 
+    </script>
+</body>
+</html>

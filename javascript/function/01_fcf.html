@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function shout(text) { return text.toUpperCase() + "!"; }
+
+            const fnRef   = shout;                 // assigned to a variable
+            const fnArray = [shout, greet];        // stored in an array
+            const fnObj   = { speak: shout };      // stored in an object
+
+            console.log(fnRef("hi"));              // HI!
+            console.log(fnArray[0]("yo"));         // YO!
+            console.log(fnObj.speak("ok")); 
+    </script>
+</body>
+</html>
